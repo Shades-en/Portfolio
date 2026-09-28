@@ -7,6 +7,9 @@ const nextConfig = {
     ignoreDuringBuilds: false,
   },
   images: {
+    // The dev server proxies remote images and times out on hosts like postimg.cc.
+    // Load them directly in the browser locally. Production keeps Vercel's optimizer.
+    unoptimized: process.env.NODE_ENV !== 'production',
     remotePatterns: [
       {
         protocol: 'https',

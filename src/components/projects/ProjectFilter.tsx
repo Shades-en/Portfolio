@@ -28,7 +28,7 @@ const ProjectFilter: React.FC<ProjectFilterProps> = ({ categories, onCategoryCha
       const categoriesArray = cardCategories ? cardCategories.split(',') : [];
       
       if (selectedCategory === 'All' || categoriesArray.includes(selectedCategory)) {
-        cardElement.style.display = 'block';
+        cardElement.style.display = 'flex';
       } else {
         cardElement.style.display = 'none';
       }

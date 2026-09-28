@@ -18,7 +18,7 @@ interface ProjectContentProps {
 
 const ProjectContent: React.FC<ProjectContentProps> = ({ project }) => {
   return (
-    <div className="p-6">
+    <div className="flex flex-1 flex-col p-6">
       <div className="flex items-center justify-between mb-3">
         <Badge variant="secondary" className="text-xs">
           {project.status}
@@ -57,8 +57,8 @@ const ProjectContent: React.FC<ProjectContentProps> = ({ project }) => {
       </div>
 
       {/* Action Buttons */}
-      <div className="flex space-x-3">
-        <Button size="sm" variant="outline" asChild className="flex-1 group/view-code">
+      <div className="mt-auto flex pt-2">
+        <Button size="sm" variant="outline" asChild className="w-full group/view-code">
           <a href={project.github} target="_blank" rel="noopener noreferrer">
             <Github className="w-4 h-4 mr-2 stroke-white group-hover/view-code:stroke-black" />
             View Code

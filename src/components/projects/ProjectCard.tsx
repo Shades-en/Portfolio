@@ -25,7 +25,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
   return (
     <div 
       data-project-categories={project.categories.join(',')}
-      className={`glass-card rounded-xl overflow-hidden group animate-fade-in-up ${
+      className={`glass-card flex h-full flex-col rounded-xl overflow-hidden group animate-fade-in-up ${
         project.featured ? 'md:col-span-2 xl:col-span-1' : ''
       }`}
     >
