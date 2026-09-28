@@ -27,10 +27,10 @@ const SummaryStat: React.FC<SummaryStatProps> = ({ number, label, icon }) => {
 
 const SkillsSummary: React.FC = () => {
   const summaryStats = [
-    { number: "6+", label: "Languages", icon: Code2 },
-    { number: "6+", label: "AI/ML Tools", icon: Brain },
-    { number: "9+", label: "Dev Frameworks", icon: Server },
-    { number: "3+", label: "Cloud Tech", icon: Cloud }
+    { number: "7+", label: "Languages", icon: Code2 },
+    { number: "10+", label: "AI/ML Tools", icon: Brain },
+    { number: "11+", label: "Dev Frameworks", icon: Server },
+    { number: "6+", label: "Cloud Tech", icon: Cloud }
   ];
 
   return (

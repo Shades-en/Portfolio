@@ -2,24 +2,26 @@
   "personal": {
     "name": "Owais Iqbal",
     "nickname": "Shades",
-    "title": "Associate Software Engineer",
+    "title": "Software Engineer",
     "company": "Lowe's Companies, Inc.",
     "location": "Bangalore, India",
     "email": "owaisiqbal2013@gmail.com",
     "phone": "+91-6362185244",
-    "tagline": "AI Engineer & Full-Stack Developer",
+    "tagline": "AI Systems Engineer",
     "bio": "I architect intelligent solutions at the intersection of AI and full-stack development. From building accessibility-first applications to automating complex workflows, I transform ideas into impactful digital experiences.",
     "closingBio": "Ready to collaborate on something extraordinary? I'm always excited to connect with fellow innovators, explore cutting-edge projects, and push the boundaries of what's possible with technology. Let's build the future together.",
     "story": [
-      "With over 4 years of experience in full-stack development and more than 2 years of experience in AI/ML Engineering, I've had the privilege of working with vibrant teams across enterprise companies, building everything from MVPs to large-scale applications serving millions of users.", 
-      "My journey has been defined by creating meaningful impact through technology. From research publications to innovation competitions, I've consistently focused on building solutions that genuinely improve people's lives. Whether working on accessibility, security, or wellness applications, I'm driven by the belief that technology should be both powerful and purposeful.", 
-      "When I'm not coding, you'll find me contributing to open-source projects, writing technical articles, or maybe gaming. I believe in continuous learning and sharing knowledge with the community."],
+      "With over 4 years of experience in full-stack development and more than 2 years of experience in AI/ML Engineering, I build production agent systems at Lowe's — from Mylow, the shopping assistant, to isolated runtimes that execute agent-generated code.",
+      "My journey has been defined by creating meaningful impact through technology. From research publications to innovation competitions, I've consistently focused on building solutions that genuinely improve people's lives. Whether working on accessibility, security, or wellness applications, I'm driven by the belief that technology should be both powerful and purposeful.",
+      "When I'm not coding, you'll find me contributing to open-source projects, writing technical articles, or maybe gaming. I believe in continuous learning and sharing knowledge with the community.",
+      "I've also led campus communities: IT Lead for Centuriton, supporting 300 participants, a core member of the Google Developer Student Club, and Head of PR and Sponsorship for the Entrepreneurship Development Cell, where we secured INR 70,000+ in sponsorships and mentored 50+ students."
+    ],
     "profileImage": "/owais-profile2.png"
   },
   "stats": {
     "projects": "10+",
     "yearsExperience": "4+",
-    "technologiesMastered": "30+"
+    "technologiesMastered": "40+"
   },
   "social": {
     "linkedin": {
@@ -36,94 +38,393 @@
     },
     "email": "mailto:owaisiqbal2013@gmail.com",
     "phone": "tel:+916362185244",
-    "resume": "https://drive.google.com/file/d/1rmdnshV79wVHCssTCWoTJ5LOlcf0snju/view?usp=drive_link"
+    "resume": "https://drive.google.com/file/d/1RPXjPdBTCE9kcrb3bVIIMPiDYW13beZF/view?usp=drive_link"
   },
   "skills": {
     "languages": [
-      { "name": "Python", "experience": "5+ years", "context": "AI/ML, automation, APIs", "category": "Programming Languages", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
-      { "name": "JavaScript", "experience": "3+ years", "context": "Full-stack, React, Node.js", "category": "Programming Languages", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
-      { "name": "TypeScript", "experience": "2+ years", "context": "Enterprise React/Next.js", "category": "Programming Languages", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" },
-      { "name": "Java", "experience": "1+ year", "context": "Spring Boot, enterprise", "category": "Programming Languages", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" },
-      { "name": "C", "experience": "Academic", "context": "Systems, algorithms", "category": "Programming Languages", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" },
-      { "name": "SQL", "experience": "2+ years", "context": "Database design, queries", "category": "Programming Languages", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" }
+      {
+        "name": "Python",
+        "experience": "5+ years",
+        "context": "AI/ML, automation, APIs",
+        "category": "Programming Languages",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+      },
+      {
+        "name": "JavaScript",
+        "experience": "3+ years",
+        "context": "Full-stack, React, Node.js",
+        "category": "Programming Languages",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+      },
+      {
+        "name": "TypeScript",
+        "experience": "2+ years",
+        "context": "Agent runtimes, React",
+        "category": "Programming Languages",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+      },
+      {
+        "name": "Java",
+        "experience": "1+ year",
+        "context": "Spring Boot, enterprise",
+        "category": "Programming Languages",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
+      },
+      {
+        "name": "C",
+        "experience": "Academic",
+        "context": "Systems, algorithms",
+        "category": "Programming Languages",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"
+      },
+      {
+        "name": "SQL",
+        "experience": "2+ years",
+        "context": "Database design, queries",
+        "category": "Programming Languages",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+      },
+      {
+        "name": "Go",
+        "experience": "Current",
+        "context": "Services and tooling",
+        "category": "Programming Languages",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg"
+      }
     ],
     "ai_ml": [
-      { "name": "HuggingFace", "experience": "1+ year", "context": "Multimodal AI, fine-tuning", "category": "AI/ML", "icon": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg" },
-      { "name": "Langchain", "experience": "2+ year", "context": "RAG systems, AI agents", "category": "AI/ML", "icon": "https://cdn.jsdelivr.net/npm/simple-icons@14.11.0/icons/langchain.svg" },
-      { "name": "OpenAI SDK", "experience": "1+ year", "context": "GPT integration, automation", "category": "AI/ML", "icon": "https://cdn.jsdelivr.net/npm/simple-icons@14.11.0/icons/openai.svg" },
-      { "name": "Google ADK", "experience": "Current", "context": "Enterprise AI solutions", "category": "AI/ML", "icon": "https://google.github.io/adk-docs/assets/agent-development-kit.png" },
-      { "name": "Agents SDK", "experience": "Current", "context": "AI agent development", "category": "AI/ML", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
-      { "name": "Arize AI", "experience": "Current", "context": "ML monitoring, tracking", "category": "AI/ML", "icon": "https://cdn.pagerduty.com/wp-content/uploads/2022/08/arize-logo-pink-icon-black-text.svg" }
+      {
+        "name": "HuggingFace",
+        "experience": "1+ year",
+        "context": "Multimodal AI, fine-tuning",
+        "category": "AI/ML",
+        "icon": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg"
+      },
+      {
+        "name": "Langchain",
+        "experience": "2+ year",
+        "context": "RAG systems, AI agents",
+        "category": "AI/ML",
+        "icon": "https://cdn.jsdelivr.net/npm/simple-icons@14.11.0/icons/langchain.svg"
+      },
+      {
+        "name": "OpenAI SDK",
+        "experience": "1+ year",
+        "context": "GPT integration, automation",
+        "category": "AI/ML",
+        "icon": "https://cdn.jsdelivr.net/npm/simple-icons@14.11.0/icons/openai.svg"
+      },
+      {
+        "name": "Google ADK",
+        "experience": "Current",
+        "context": "Enterprise AI solutions",
+        "category": "AI/ML",
+        "icon": "https://google.github.io/adk-docs/assets/agent-development-kit.png"
+      },
+      {
+        "name": "OpenAI Agents SDK",
+        "experience": "Current",
+        "context": "Agent workflows",
+        "category": "AI/ML",
+        "icon": "https://cdn.jsdelivr.net/npm/simple-icons@14.11.0/icons/openai.svg"
+      },
+      {
+        "name": "Arize AI",
+        "experience": "Current",
+        "context": "ML monitoring, tracking",
+        "category": "AI/ML",
+        "icon": "https://cdn.pagerduty.com/wp-content/uploads/2022/08/arize-logo-pink-icon-black-text.svg"
+      },
+      {
+        "name": "PyTorch",
+        "experience": "Current",
+        "context": "Training, quantization",
+        "category": "AI/ML",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg"
+      },
+      {
+        "name": "Vercel AI SDK",
+        "experience": "Current",
+        "context": "Streaming agent runtimes",
+        "category": "AI/ML",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg"
+      },
+      {
+        "name": "MCP",
+        "experience": "Current",
+        "context": "On-demand tool loading",
+        "category": "AI/ML",
+        "icon": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/modelcontextprotocol.svg"
+      },
+      {
+        "name": "A2A",
+        "experience": "Current",
+        "context": "Multi-agent coordination",
+        "category": "AI/ML",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg"
+      }
     ],
     "backend": [
-      { "name": "FastAPI", "experience": "2+ year", "context": "High-performance APIs", "category": "Backend", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" },
-      { "name": "Node.js", "experience": "3+ years", "context": "RESTful APIs, microservices", "category": "Backend", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" },
-      { "name": "Django", "experience": "1+ year", "context": "Web apps, admin panels", "category": "Backend", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" },
-      { "name": "Flask", "experience": "1+ year", "context": "Lightweight APIs", "category": "Backend", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" },
-      { "name": "Spring Boot", "experience": "1+ year", "context": "Enterprise Java apps", "category": "Backend", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" }
+      {
+        "name": "FastAPI",
+        "experience": "2+ year",
+        "context": "High-performance APIs",
+        "category": "Backend",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"
+      },
+      {
+        "name": "Node.js",
+        "experience": "3+ years",
+        "context": "RESTful APIs, microservices",
+        "category": "Backend",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+      },
+      {
+        "name": "Django",
+        "experience": "1+ year",
+        "context": "Web apps, admin panels",
+        "category": "Backend",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg"
+      },
+      {
+        "name": "Flask",
+        "experience": "1+ year",
+        "context": "Lightweight APIs",
+        "category": "Backend",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg"
+      },
+      {
+        "name": "Spring Boot",
+        "experience": "1+ year",
+        "context": "Enterprise Java apps",
+        "category": "Backend",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg"
+      }
     ],
     "frontend": [
-      { "name": "React.js", "experience": "3+ years", "context": "MicroFrontends, SPAs", "category": "Frontend", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" },
-      { "name": "Next.js", "experience": "1+ year", "context": "SSG/SSR applications", "category": "Frontend", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" },
-      { "name": "ThreeJS", "experience": "Project-based", "context": "3D visualizations", "category": "Frontend", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" },
-      { "name": "HTML/CSS", "experience": "4+ years", "context": "Responsive design", "category": "Frontend", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" }
+      {
+        "name": "React.js",
+        "experience": "3+ years",
+        "context": "MicroFrontends, SPAs",
+        "category": "Frontend",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+      },
+      {
+        "name": "Next.js",
+        "experience": "1+ year",
+        "context": "SSG/SSR applications",
+        "category": "Frontend",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg"
+      },
+      {
+        "name": "ThreeJS",
+        "experience": "Project-based",
+        "context": "3D visualizations",
+        "category": "Frontend",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg"
+      },
+      {
+        "name": "HTML/CSS",
+        "experience": "4+ years",
+        "context": "Responsive design",
+        "category": "Frontend",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+      },
+      {
+        "name": "TanStack Start",
+        "experience": "Current",
+        "context": "Full-stack React",
+        "category": "Frontend",
+        "icon": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/tanstack.svg"
+      },
+      {
+        "name": "TanStack Query",
+        "experience": "Current",
+        "context": "Server state",
+        "category": "Frontend",
+        "icon": "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/tanstack.svg"
+      }
     ],
     "cloud_databases": [
-      { "name": "Microsoft Azure", "experience": "Project-based", "context": "Cloud deployment, Logic Apps", "category": "Cloud & Databases", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" },
-      { "name": "Kubernetes", "experience": "Project-based", "context": "Pod deployment, clusters", "category": "Cloud & Databases", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" },
-      { "name": "Docker", "experience": "2+ years", "context": "Containerization", "category": "Cloud & Databases", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" },
-      { "name": "MongoDB", "experience": "2+ year", "context": "NoSQL databases", "category": "Cloud & Databases", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" },
-      { "name": "Redis", "experience": "1+ year", "context": "Caching, sessions", "category": "Cloud & Databases", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" },
-      { "name": "Linux Systems", "experience": "1+ years", "context": "Terminal commands, system administration", "category": "Cloud & Databases", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" }
+      {
+        "name": "Microsoft Azure",
+        "experience": "Project-based",
+        "context": "Cloud deployment, Logic Apps",
+        "category": "Cloud & Databases",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg"
+      },
+      {
+        "name": "Kubernetes",
+        "experience": "Project-based",
+        "context": "Pod deployment, clusters",
+        "category": "Cloud & Databases",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg"
+      },
+      {
+        "name": "Docker",
+        "experience": "2+ years",
+        "context": "Containerization",
+        "category": "Cloud & Databases",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
+      },
+      {
+        "name": "MongoDB",
+        "experience": "2+ year",
+        "context": "NoSQL databases",
+        "category": "Cloud & Databases",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"
+      },
+      {
+        "name": "Redis",
+        "experience": "1+ year",
+        "context": "Caching, semantic retrieval",
+        "category": "Cloud & Databases",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg"
+      },
+      {
+        "name": "Linux Systems",
+        "experience": "1+ years",
+        "context": "Systems, microVMs",
+        "category": "Cloud & Databases",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg"
+      },
+      {
+        "name": "PostgreSQL",
+        "experience": "Project-based",
+        "context": "Relational data",
+        "category": "Cloud & Databases",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
+      },
+      {
+        "name": "MySQL",
+        "experience": "Project-based",
+        "context": "Azure MySQL, app data",
+        "category": "Cloud & Databases",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+      },
+      {
+        "name": "RabbitMQ",
+        "experience": "Current",
+        "context": "Message queues",
+        "category": "Cloud & Databases",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg"
+      },
+      {
+        "name": "RedisVL",
+        "experience": "Current",
+        "context": "Semantic retrieval",
+        "category": "Cloud & Databases",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg"
+      },
+      {
+        "name": "AWS",
+        "experience": "Current",
+        "context": "S3, EKS",
+        "category": "Cloud & Databases",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg"
+      }
     ]
   },
   "experience": [
     {
       "id": 1,
+      "title": "Software Engineer",
+      "company": "Lowe's Companies, Inc.",
+      "location": "Bangalore, India",
+      "logo": "/professional-experience-logos/lowes.png",
+      "duration": "Jun 2026 – Present",
+      "description": "Production pilot for Mylow, Lowe's shopping assistant. Agents use workflow guides and API specifications to generate JavaScript that runs in isolated Firecracker microVMs.",
+      "achievements": [
+        "Designed the pilot and coordinated implementation across engineers",
+        "Ran agent-generated JavaScript in isolated Firecracker microVMs",
+        "Used prewarmed VM pools and snapshots to reduce startup overhead",
+        "Cut initial tool context from 126,000 to 4,000 tokens, leaving room for conversation history"
+      ],
+      "technologies": [
+        "JavaScript",
+        "Firecracker",
+        "Linux"
+      ]
+    },
+    {
+      "id": 2,
       "title": "Associate Software Engineer",
       "company": "Lowe's Companies, Inc.",
       "location": "Bangalore, India",
       "logo": "/professional-experience-logos/lowes.png",
-      "duration": "Jul 2024 – Present",
-      "description": "Dual-focused role designing and implementing Multi Agent Systems (MAS) with context routing and enhancing reusable MicroFrontend (MFE) applications delivering scalable updates via CDN while spearheading AI-driven automation initiatives.",
+      "duration": "Jul 2024 – May 2026",
+      "description": "Built workflow-specific agents and shared systems for Mylow, and rolled out AI-assisted engineering workflows across teams.",
       "achievements": [
-        "Enhanced MicroFrontend architecture delivering rapid, scalable updates to millions of users",
-        "Championed AI-driven automation for vulnerability resolution and intelligent code generation",
-        "Designed complex Agentic Workflows for Lowe's e-commerce companion - mylow",
-        "Rolled out coordination protocols for agent communication for MAS and shared memory for personalization",
-        "Implemented AI solutions using Langchain, Google ADK, OpenAI, and HuggingFace technologies"
+        "Built workflow-specific subagents, Agent2Agent (A2A) coordination, and shared memory for personalization, cutting agent conflicts by up to 30% with responses under one second",
+        "Implemented skill-based progressive disclosure for MCP tools so agents load the relevant definitions on demand",
+        "Built an AI-assisted workflow for security patching across repositories, then led workshops and wrote onboarding guides to drive adoption",
+        "Automated collection of representative product data for feature tests and bug reproduction, returning test data in minutes",
+        "Enhanced reusable MicroFrontend applications that ship scalable updates to millions of users",
+        "Implemented AI solutions using Langchain, Google ADK, OpenAI, and HuggingFace"
       ],
-      "technologies": ["Python", "FastAPI", "Google ADK", "OpenAI SDK", "Langchain", "HuggingFace", "MCP", "React.js", "Redux", "Figma", "Docker", "Node.js"]
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "Google ADK",
+        "OpenAI SDK",
+        "Langchain",
+        "HuggingFace",
+        "MCP",
+        "A2A",
+        "React.js",
+        "Redux",
+        "Figma",
+        "Docker",
+        "Node.js"
+      ]
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "Software Engineer Intern",
       "company": "Zebra Technologies",
       "location": "Bangalore, India",
       "logo": "/professional-experience-logos/zebra.png",
       "duration": "Jan 2024 – Jun 2024",
-      "description": "Deployed pods and services in Kubernetes clusters with L7 load balancing. Developed prototypes showcasing SingleStore as vector store utilizing RAG with Langchain.",
+      "description": "Combined natural-language-to-SQL agents with vector search, built retrieval-augmented generation prototypes, and deployed Kubernetes workloads on Azure.",
       "achievements": [
-        "Designed Logic apps for application secrets expiry notification",
-        "Implemented Retrieval Augmented Generation solutions",
-        "Managed cloud infrastructure and container orchestration"
+        "Combined natural-language-to-SQL agents with ScaNN vector search, improving relevant product retrieval by 50%",
+        "Built retrieval-augmented generation prototypes with SingleStore and LangChain",
+        "Deployed Kubernetes workloads with Layer 7 load balancing",
+        "Built Azure Logic Apps alerts for expiring application secrets"
       ],
-      "technologies": ["Microsoft Azure", "SingleStore", "Langchain", "SQL", "Docker", "Linux", "Terraform", "Kubernetes"]
+      "technologies": [
+        "Microsoft Azure",
+        "SingleStore",
+        "Langchain",
+        "ScaNN",
+        "SQL",
+        "Docker",
+        "Linux",
+        "Terraform",
+        "Kubernetes"
+      ]
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "Project Intern",
       "company": "Volvo Group",
       "location": "Bangalore, India",
       "logo": "/professional-experience-logos/volvo.png",
       "duration": "Aug 2022 – Nov 2022",
-      "description": "Developed innovative Faceless Recruitment System featuring bias-free hiring through anonymous candidate evaluation. Built full-stack application with secure authentication and automated screening workflows. Led intern team through complete development cycle and pitched solution to HR leadership.",
+      "description": "Led the intern team that built a Node.js and Azure MySQL prototype for anonymous first-round screening, and presented it to HR and hiring managers.",
       "achievements": [
-        "Built complete recruitment platform with Azure MySQL Database and Nodejs Backend",
-        "Deployed application using Heroku and Docker",
-        "Led cross-functional team of interns to project success"
+        "Reduced shortlisting time by 70% with anonymous candidate evaluation",
+        "Built the screening prototype with a Node.js backend and Azure MySQL",
+        "Deployed the application using Heroku and Docker"
       ],
-      "technologies": ["Node.js", "EJS", "Figma", "SQL", "Azure", "Heroku"]
+      "technologies": [
+        "Node.js",
+        "EJS",
+        "Figma",
+        "SQL",
+        "Azure",
+        "Heroku"
+      ]
     }
   ],
   "education": {
@@ -131,34 +432,92 @@
     "institution": "Ramaiah Institute of Technology",
     "duration": "Nov 2020 – Jun 2024",
     "cgpa": "9.56/10.0",
-    "location": "Bangalore, India"
+    "location": "Bangalore, India",
+    "coursework": [
+      "Machine Learning",
+      "Computer Vision",
+      "Data Science",
+      "Business Analytics",
+      "Design and Analysis of Algorithms",
+      "Operating Systems",
+      "Distributed Storage Technologies"
+    ]
   },
   "projects": [
+    {
+      "id": 10,
+      "title": "ARI",
+      "subtitle": "Agent Runtime Interface",
+      "description": "TypeScript agent runtime on the Vercel AI SDK with provider-neutral streaming, turn steering, queued follow-ups, and cancellation that preserves partial output.",
+      "longDescription": "Session forks and context compaction over append-only transcripts. Specifies Redis persistence and proposes pub/sub for cross-instance cancellation.",
+      "technologies": [
+        "TypeScript",
+        "Vercel AI SDK",
+        "Redis",
+        "Pub/Sub"
+      ],
+      "github": "https://github.com/Shades-en/ari",
+      "featured": true,
+      "categories": [
+        "AI/ML",
+        "Developer Tools"
+      ],
+      "image": "https://opengraph.githubassets.com/1/Shades-en/ari",
+      "status": "Open Source",
+      "priority": 0
+    },
     {
       "id": 1,
       "title": "Foresight",
       "subtitle": "AI Accessibility Accelerator",
-      "description": "Open-source accessibility accelerator for visually impaired individuals utilizing ShareGPT4V, Detectron2, and Gemma 7B models. Improved visual comprehension by 11% over base model with voice-controlled navigation.",
-      "longDescription": "Research project under Unisys & Ramaiah Institute of Technology focusing on multimodal generative AI for accessibility. Combines LLAVA-1.5, Gemma 7B, and Detectron2 for reduced hallucinations and enhanced object recognition.",
-      "technologies": ["ShareGPT4V", "Detectron2", "Gemma 7B", "OpenAI Whisper", "Python", "AI/ML"],
+      "description": "Accessibility assistant for people with visual impairments. Combines ShareGPT4V, Mask R-CNN via Detectron2, and Gemma 7B to ground scene descriptions in detected objects. Human-rated caption comprehensiveness on COCO rose from 63% to 72%.",
+      "longDescription": "Led a four-person research team with Unisys and Ramaiah Institute of Technology. Sharded model weights across GPU and system memory and used INT8 quantization. Voice-controlled navigation remains part of the assistant.",
+      "technologies": [
+        "ShareGPT4V",
+        "Detectron2",
+        "Gemma 7B",
+        "PyTorch",
+        "INT8 Quantization",
+        "OpenAI Whisper",
+        "Python"
+      ],
       "github": "https://github.com/Shades-en/Foresight",
       "featured": true,
-      "categories": ["AI/ML", "Healthcare", "Computer Vision", "Natural Language Processing"],
-      "image": "https://i.postimg.cc/bYkBPsQD/foresight.png",
+      "categories": [
+        "AI/ML",
+        "Healthcare",
+        "Computer Vision",
+        "Natural Language Processing"
+      ],
+      "image": "/projects/foresight.png",
       "status": "Published Research",
       "priority": 1
     },
     {
       "id": 2,
-      "title": "PasswordlessAuth",
-      "subtitle": "Identity Provider SDK",
-      "description": "Identity Provider SDK enabling passwordless authentication through facial verification, voice recognition, NFC, ECG, QR codes, and FIDO authentication. Combines 5 authentication methods with SSO.",
-      "longDescription": "Research project providing comprehensive passwordless authentication solutions for web and mobile applications. Implements Facenet for facial verification, Resemblyzer for voice recognition, and WebAuthn API for FIDO authentication.",
-      "technologies": ["Facenet", "Resemblyzer", "WebAuthn API", "Siamese Neural Networks", "NFC", "Bluetooth"],
+      "title": "AuthEZ",
+      "subtitle": "Passwordless Identity Provider",
+      "description": "Passwordless identity provider and SDK. Fine-tuned FaceNet and a GE2E-trained LSTM speaker encoder, parallelized video-frame processing, and added FIDO/WebAuthn.",
+      "longDescription": "Led a four-person research team with Unisys and Ramaiah Institute of Technology. Also prototyped ECG sign-in with a sensor and NodeMCU board: heartbeat segments around R peaks feed a Siamese network for pairwise identity verification. NFC, QR, and Bluetooth remain part of the SDK.",
+      "technologies": [
+        "FaceNet",
+        "GE2E LSTM",
+        "WebAuthn",
+        "Siamese Neural Networks",
+        "ECG",
+        "NodeMCU",
+        "NFC",
+        "Bluetooth"
+      ],
       "github": "https://github.com/Shades-en/PasswordlessAuth",
       "featured": true,
-      "categories": ["Security", "AI/ML", "Computer Vision", "Audio Processing"],
-      "image": "https://i.postimg.cc/D0Ph4ms6/passwordless-Auth.png",
+      "categories": [
+        "Security",
+        "AI/ML",
+        "Computer Vision",
+        "Audio Processing"
+      ],
+      "image": "/projects/authez.png",
       "status": "Open Source",
       "priority": 2
     },
@@ -168,11 +527,20 @@
       "subtitle": "Mental Health Platform",
       "description": "Mental health surveillance and assessment platform for teens and students. Features personalized music recommendations with Solfeggio frequencies and AI-powered mental health assistance.",
       "longDescription": "Comprehensive mental health platform analyzing journal entries to provide personalized support. Integrates specific brain-targeting frequencies and AI-driven goal generation for depression support.",
-      "technologies": ["Python", "AI/ML", "Natural Language Processing"],
+      "technologies": [
+        "Python",
+        "AI/ML",
+        "Natural Language Processing"
+      ],
       "github": "https://github.com/Shades-en/MindMap",
       "featured": false,
-      "categories": ["Healthcare", "AI/ML", "Audio Processing", "Natural Language Processing"],
-      "image": "https://i.postimg.cc/nz8NK74x/image.png",
+      "categories": [
+        "Healthcare",
+        "AI/ML",
+        "Audio Processing",
+        "Natural Language Processing"
+      ],
+      "image": "/projects/memoirs.png",
       "status": "Active Development",
       "priority": 3
     },
@@ -182,11 +550,20 @@
       "subtitle": "Student Collaboration Platform",
       "description": "A collaborative platform that empowers students to showcase their skills, projects, and accomplishments while fostering a vibrant community of learning and collaboration.",
       "longDescription": "Full-stack platform enabling students to create comprehensive profiles highlighting skills and achievements, join clubs, collaborate across colleges, and share educational resources. Features inter-college collaboration, club activities, and notification systems.",
-      "technologies": ["React.js", "Node.js", "Express", "MongoDB", "Firebase"],
+      "technologies": [
+        "React.js",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Firebase"
+      ],
       "github": "https://github.com/Shades-en/studentbuzz",
       "featured": false,
-      "categories": ["Fullstack Development", "Social Platform"],
-      "image": "https://i.postimg.cc/pLpSgkkx/image.png",
+      "categories": [
+        "Fullstack Development",
+        "Social Platform"
+      ],
+      "image": "/projects/studentbuzz.png",
       "status": "Completed",
       "priority": 6
     },
@@ -196,11 +573,23 @@
       "subtitle": "Promotions Management UI",
       "description": "Full-stack application for Promonade promotions management system built with modern React and Spring boot technologies and beautiful UI components.",
       "longDescription": "Modern React frontend for promotions management featuring responsive design with Tailwind CSS, interactive charts with Recharts, and comprehensive UI components using Shadcn. Integrates with backend promotions management system.",
-      "technologies": ["React.js", "Spring Boot", "Java", "PostgreSQL", "Tailwind CSS", "Shadcn", "Lucide Icons", "Recharts"],
+      "technologies": [
+        "React.js",
+        "Spring Boot",
+        "Java",
+        "PostgreSQL",
+        "Tailwind CSS",
+        "Shadcn",
+        "Lucide Icons",
+        "Recharts"
+      ],
       "github": "https://github.com/Shades-en/promonade-ui",
       "featured": false,
-      "categories": ["Fullstack Development", "Enterprise"],
-      "image": "https://i.postimg.cc/3JByPFNL/image.png",
+      "categories": [
+        "Fullstack Development",
+        "Enterprise"
+      ],
+      "image": "/projects/promonade.png",
       "status": "Completed",
       "priority": 8
     },
@@ -210,11 +599,20 @@
       "subtitle": "Automated Parking Security",
       "description": "Automated vehicle theft detection system for parking facilities using computer vision and barcode scanning technology.",
       "longDescription": "Python-based security system that detects vehicle theft in real-time using moving object detection, Frame differencing techniques and barcode scanning for parking entry validation. Notifies security personnel about unauthorized vehicle movements with automated monitoring.",
-      "technologies": ["Python", "OpenCV", "Computer Vision", "Digital Image Processing"],
+      "technologies": [
+        "Python",
+        "OpenCV",
+        "Computer Vision",
+        "Digital Image Processing"
+      ],
       "github": "https://github.com/Shades-en/Car-theft-detection-Parking",
       "featured": false,
-      "categories": ["AI/ML", "Security", "Computer Vision"],
-      "image": "https://i.postimg.cc/SKKtWd2H/image.png",
+      "categories": [
+        "AI/ML",
+        "Security",
+        "Computer Vision"
+      ],
+      "image": "/projects/car-theft-detection-system.png",
       "status": "Completed",
       "priority": 5
     },
@@ -224,11 +622,21 @@
       "subtitle": "QR-Based Restaurant Management",
       "description": "Hotel management system that takes orders for each table based on scanning QR codes available at tables, streamlining the dining experience.",
       "longDescription": "Django-based restaurant management system featuring QR code table ordering, MongoDB integration, email notifications, and comprehensive order management. Includes both customer-facing ordering interface and restaurant management dashboard.",
-      "technologies": ["Python", "Django", "MongoDB", "HTML", "CSS", "JavaScript"],
+      "technologies": [
+        "Python",
+        "Django",
+        "MongoDB",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
       "github": "https://github.com/Shades-en/Bubble-Bop-Food-Dine-In",
       "featured": false,
-      "categories": ["Fullstack Development", "Restaurant Tech"],
-      "image": "https://i.postimg.cc/fWPqYYDr/image.png",
+      "categories": [
+        "Fullstack Development",
+        "Restaurant Tech"
+      ],
+      "image": "/projects/bubble-bop.png",
       "status": "Completed",
       "priority": 9
     },
@@ -238,11 +646,19 @@
       "subtitle": "File Conversion Platform",
       "description": "Open-source multiformat bulk file conversion platform that won 2nd place at Reva Hack 2021 hackathon.",
       "longDescription": "Django-based file conversion platform supporting multiple file formats with bulk processing capabilities. Features user-friendly interface for seamless file format conversions, developed as part of hackathon competition.",
-      "technologies": ["Python", "Django", "File Processing", "Web Development"],
+      "technologies": [
+        "Python",
+        "Django",
+        "File Processing",
+        "Web Development"
+      ],
       "github": "https://github.com/Shades-en/myxable",
       "featured": false,
-      "categories": ["Fullstack Development", "Utility"],
-      "image": "https://i.postimg.cc/j2hVS5Jb/image.png",
+      "categories": [
+        "Fullstack Development",
+        "Utility"
+      ],
+      "image": "/projects/myxable.png",
       "status": "Completed",
       "priority": 7
     },
@@ -252,11 +668,23 @@
       "subtitle": "Faceless Recruitment System",
       "description": "Innovative recruitment platform eliminating bias through faceless hiring processes, developed during Volvo Group internship.",
       "longDescription": "Node.js-based recruitment system designed to reduce hiring bias by focusing on skills and qualifications rather than personal attributes. Features comprehensive candidate evaluation, MySQL database integration, and EJS templating for dynamic content rendering.",
-      "technologies": ["Node.js", "Express", "MySQL", "Sequelize", "EJS", "HTML", "CSS"],
+      "technologies": [
+        "Node.js",
+        "Express",
+        "MySQL",
+        "Sequelize",
+        "EJS",
+        "HTML",
+        "CSS"
+      ],
       "github": "https://github.com/Shades-en/Valunique",
       "featured": false,
-      "categories": ["Fullstack Development", "HR Tech", "Enterprise"],
-      "image": "https://i.postimg.cc/SRjy3CvP/image.png",
+      "categories": [
+        "Fullstack Development",
+        "HR Tech",
+        "Enterprise"
+      ],
+      "image": "/projects/valunique.png",
       "status": "Completed",
       "priority": 4
     }
@@ -264,20 +692,20 @@
   "publications": [
     {
       "title": "Foresight: Empowering Visually Impaired Individuals through Multimodal Generative AI",
-      "venue": "IEEE",
+      "venue": "IEEE ICOCT",
       "doi": "10.1109/ICOCT64433.2025.11118397",
       "url": "https://doi.org/10.1109/ICOCT64433.2025.11118397",
-      "date": "Aug 2025",
-      "description": "Research on multimodal AI systems for accessibility enhancement",
+      "date": "Jun 2025",
+      "description": "First-author paper on grounding scene descriptions for people with visual impairments. IEEE ICOCT, Bengaluru.",
       "category": "research"
     },
     {
       "title": "AuthEZ: A Multifaceted Identity Provider Service using Facial, Voice, and In-App Authentication",
-      "venue": "IEEE",
+      "venue": "IEEE GCAT",
       "doi": "10.1109/GCAT62922.2024.10923933",
       "url": "https://doi.org/10.1109/GCAT62922.2024.10923933",
       "date": "Oct 2024",
-      "description": "Comprehensive study on passwordless authentication methodologies",
+      "description": "First-author paper on facial, voice, and in-app authentication. IEEE GCAT, Bengaluru.",
       "category": "research"
     },
     {
@@ -307,17 +735,25 @@
   ],
   "achievements": [
     {
+      "title": "Lowe's Raise the Roof Award",
+      "organization": "Lowe's Companies, Inc.",
+      "year": "2026",
+      "description": "Recognized for the Purchase Agent: Instant Add-to-Cart, fulfillment rescheduling, safer cart management, and the Pro Quote architecture.",
+      "category": "corporate",
+      "url": "https://drive.google.com/file/d/1u1XKv4IWpwfi8Rw53GNUOZEq3rDyfokO/view?usp=sharing"
+    },
+    {
       "title": "Lowe's Q2 Changemaker Award",
       "organization": "Lowe's Companies, Inc.",
       "year": "2025",
-      "description": "Awarded for bringing AI and Dev Efficiency to life and excelling in actions.",
+      "description": "Introduced skill-based MCP tool loading for Mylow, Lowe's shopping assistant.",
       "category": "corporate"
     },
     {
       "title": "Lowe's Individual Excellence Award",
       "organization": "Lowe's Companies, Inc.",
       "year": "2025",
-      "description": "Awarded for bringing the Lowe's core values to life and excelling in actions. Superior sense of ownership and achieving against odds.",
+      "description": "Built an AI-assisted security patching workflow and led its adoption across engineering teams.",
       "category": "corporate",
       "url": "https://drive.google.com/file/d/1yrIC9wy2_VlhKVsrggzauwpuI17U6bS4/view?usp=drivesdk&usp=embed_facebook"
     },
@@ -325,7 +761,7 @@
       "title": "Lowe's Spot Award",
       "organization": "Lowe's Companies, Inc.",
       "year": "2024",
-      "description": "Immediate recognition for taking action at the right time and going all out in getting the job done.",
+      "description": "Automated test-data collection for feature tests and bug reproduction.",
       "category": "corporate",
       "url": "https://drive.google.com/file/d/1u4wFx8khOBt7NiXoSHrRgmUTfEmheq4W/view?usp=drivesdk&usp=embed_facebook"
     },
@@ -333,19 +769,26 @@
       "title": "Pradarshana 2024 - 1st Place",
       "organization": "Ramaiah Institute of Technology",
       "year": "2024",
-      "description": "First place at Final Year innovation exhibition for Foresight project",
+      "description": "First place at Pradarshana 2024 for Foresight, an accessibility assistant.",
       "category": "competitive",
       "url": "https://drive.google.com/file/d/1PRPSAcT3uvEDA2iZMDprFA1Jv5zae3yd/view?usp=sharing&usp=embed_facebook"
     },
     {
-      "title": "Campus Research Certificate",
+      "title": "Unisys Certificate of Recognition",
       "organization": "Unisys India",
       "year": "2024",
-      "description": "Recognition for Foresight: Accessibility Accelerator Using Multimodal Generative AI",
+      "description": "Recognition for campus research on Foresight.",
       "category": "academic",
       "url": "https://drive.google.com/file/d/1ovpyEYgLy3r6h-vEP-QZK_MA9NcHFGBH/view?usp=drivesdk&usp=embed_facebook"
     },
-    { 
+    {
+      "title": "Unisys Innovation Program Y14 Finalist",
+      "organization": "Unisys India",
+      "year": "2024",
+      "description": "AuthEZ reached the final round, with seven teams selected from 700+ entries.",
+      "category": "competitive"
+    },
+    {
       "title": "Reva Hack 2021 - 2nd Place",
       "organization": "Reva University",
       "year": "2021",
@@ -387,7 +830,15 @@
           "credentialId": "RNJFP74S7RYF"
         }
       ],
-      "skills": ["Neural Networks", "Computer Vision", "Natural Language Processing", "Convolutional Neural Networks", "TensorFlow", "Supervised Learning", "Unsupervised Learning"]
+      "skills": [
+        "Neural Networks",
+        "Computer Vision",
+        "Natural Language Processing",
+        "Convolutional Neural Networks",
+        "TensorFlow",
+        "Supervised Learning",
+        "Unsupervised Learning"
+      ]
     },
     {
       "id": 2,
@@ -415,7 +866,12 @@
           "credentialId": "X85NDRLLFGD2"
         }
       ],
-      "skills": ["Cloud Computing", "Azure Services", "Cloud Architecture", "DevOps"]
+      "skills": [
+        "Cloud Computing",
+        "Azure Services",
+        "Cloud Architecture",
+        "DevOps"
+      ]
     },
     {
       "id": 3,
@@ -431,13 +887,36 @@
         }
       ],
       "description": "Container orchestration, cluster management, and cloud-native application deployment",
-      "skills": ["Container Orchestration", "DevOps", "Cloud Native", "Microservices"]
+      "skills": [
+        "Container Orchestration",
+        "DevOps",
+        "Cloud Native",
+        "Microservices"
+      ]
     }
   ],
   "seo": {
-    "title": "Owais Iqbal - AI Engineer & Full-Stack Developer",
-    "description": "Associate Software Engineer at Lowe's specializing in AI-driven automation, Full-Stack development and accessibility technology. Expert in Python, React.js, and cloud technologies.",
-    "keywords": ["Owais Iqbal", "AI Engineer", "Full Stack Developer", "Python", "React", "Machine Learning", "Accessibility Technology", "Lowe's", "Software Engineer", "Bangalore", "Generative AI", "Ramaiah Institute of Technology", "Zebra Technologies", "Unisys", "Presidency", "lowes"],
+    "title": "Owais Iqbal - AI Systems Engineer",
+    "description": "Software Engineer at Lowe's building production AI agents, full-stack systems, and accessibility technology. Python, TypeScript, React, and cloud infrastructure.",
+    "keywords": [
+      "Owais Iqbal",
+      "AI Systems Engineer",
+      "Python",
+      "TypeScript",
+      "React",
+      "Machine Learning",
+      "Accessibility Technology",
+      "Lowe's",
+      "Software Engineer",
+      "Bangalore",
+      "Generative AI",
+      "MCP",
+      "AI Agents",
+      "Ramaiah Institute of Technology",
+      "Zebra Technologies",
+      "Unisys",
+      "lowes"
+    ],
     "ogImage": "/owais-profile2.png",
     "googleSiteVerification": "oNrOrBYC8Dz7PNuaUMPlYXCVWaPbmLofyH5Q9EoXg50",
     "icon": {
