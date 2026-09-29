@@ -32,6 +32,11 @@ const Skills: React.FC = () => {
       skills: personalInfo.skills.ai_ml
     },
     {
+      title: 'Cloud & Databases',
+      icon: Cloud,
+      skills: personalInfo.skills.cloud_databases
+    },
+    {
       title: 'Backend Development',
       icon: Server,
       skills: personalInfo.skills.backend
@@ -40,11 +45,6 @@ const Skills: React.FC = () => {
       title: 'Frontend Development',
       icon: Monitor,
       skills: personalInfo.skills.frontend
-    },
-    {
-      title: 'Cloud & Databases',
-      icon: Cloud,
-      skills: personalInfo.skills.cloud_databases
     }
   ];
 
