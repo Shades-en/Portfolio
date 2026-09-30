@@ -69,3 +69,70 @@
     transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
   }
 }
+
+@layer components {
+  @keyframes load-in {
+    from {
+      opacity: 0;
+      transform: translate3d(0, var(--load-distance), 0) scale(var(--load-scale));
+      filter: blur(var(--load-blur));
+    }
+
+    to {
+      opacity: 1;
+      transform: translate3d(0, 0, 0) scale(1);
+      filter: blur(0);
+    }
+  }
+
+  .load-in {
+    --load-distance: 18px;
+    --load-delay: 480ms;
+    --load-duration: 980ms;
+    --load-scale: 0.99;
+    --load-blur: 0px;
+    opacity: 0;
+    animation: load-in var(--load-duration) cubic-bezier(0.16, 1, 0.3, 1) var(--load-delay) forwards;
+  }
+
+  .load-headline {
+    --load-distance: 24px;
+    --load-delay: 760ms;
+    --load-duration: 1280ms;
+    --load-scale: 0.985;
+    --load-blur: 20px;
+  }
+
+  .load-text {
+    --load-blur: 16px;
+  }
+
+  .load-delay-early {
+    --load-delay: 980ms;
+  }
+
+  .load-delay-mid {
+    --load-delay: 1220ms;
+  }
+
+  .load-delay-late {
+    --load-delay: 1920ms;
+  }
+
+  .load-delay-latest {
+    --load-delay: 2320ms;
+  }
+
+  .load-surface {
+    --load-distance: 14px;
+    --load-duration: 1320ms;
+    --load-scale: 0.975;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .load-in {
+      opacity: 1;
+      animation: none;
+    }
+  }
+}
