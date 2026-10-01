@@ -8,13 +8,32 @@
     "email": "owaisiqbal2013@gmail.com",
     "phone": "+91-6362185244",
     "tagline": "AI Systems Engineer",
+    "intro": "I build AI agents that hold up in production: agent runtimes, sandboxed code execution, and the full-stack products around them. Right now that means Mylow, Lowe's shopping assistant.",
     "bio": "I architect intelligent solutions at the intersection of AI and full-stack development. From building accessibility-first applications to automating complex workflows, I transform ideas into impactful digital experiences.",
     "closingBio": "Ready to collaborate on something extraordinary? I'm always excited to connect with fellow innovators, explore cutting-edge projects, and push the boundaries of what's possible with technology. Let's build the future together.",
     "story": [
       "With over 4 years of experience in full-stack development and more than 2 years of experience in AI/ML Engineering, I build production agent systems at Lowe's — from Mylow, the shopping assistant, to isolated runtimes that execute agent-generated code.",
       "My journey has been defined by creating meaningful impact through technology. From research publications to innovation competitions, I've consistently focused on building solutions that genuinely improve people's lives. Whether working on accessibility, security, or wellness applications, I'm driven by the belief that technology should be both powerful and purposeful.",
-      "When I'm not coding, you'll find me contributing to open-source projects, writing technical articles, or maybe gaming. I believe in continuous learning and sharing knowledge with the community.",
-      "I've also led campus communities: IT Lead for Centuriton, supporting 300 participants, a core member of the Google Developer Student Club, and Head of PR and Sponsorship for the Entrepreneurship Development Cell, where we secured INR 70,000+ in sponsorships and mentored 50+ students."
+      "When I'm not coding, you'll find me contributing to open-source projects, writing technical articles, or maybe gaming. I believe in continuous learning and sharing knowledge with the community."
+    ],
+    "leadership": "I've also led campus communities: IT Lead for Centuriton, supporting 300 participants, a core member of the Google Developer Student Club, and Head of PR and Sponsorship for the Entrepreneurship Development Cell, where we secured INR 70,000+ in sponsorships and mentored 50+ students.",
+    "principles": [
+      {
+        "title": "Clean code",
+        "description": "Writing maintainable, scalable code that stands the test of time."
+      },
+      {
+        "title": "Innovation",
+        "description": "Staying ahead of technology trends and implementing cutting-edge solutions."
+      },
+      {
+        "title": "Collaboration",
+        "description": "Working effectively with cross-functional teams to deliver exceptional results."
+      },
+      {
+        "title": "Performance",
+        "description": "Optimizing applications for speed, accessibility, and user experience."
+      }
     ],
     "profileImage": "/owais-profile2.png"
   },
