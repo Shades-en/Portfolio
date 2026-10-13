@@ -1,31 +1,29 @@
-import Navigation from '@/components/navigation';
-import Hero from '@/components/hero';
-import About from '@/components/about';
-import Skills from '@/components/skills';
-import Experience from '@/components/experience';
-import Projects from '@/components/projects';
-import Publications from '@/components/publications';
-import Certifications from '@/components/certifications';
-import Awards from '@/components/awards';
-import Contact from '@/components/contact';
-import Footer from '@/components/footer';
+import { Footer } from '@/components/layout/Footer';
+import { Navbar } from '@/components/layout/Navbar';
+import { About } from '@/components/sections/About';
+import { Contact } from '@/components/sections/contact/Contact';
+import { Experience } from '@/components/sections/Experience';
+import { Hero } from '@/components/sections/Hero';
+import { Projects } from '@/components/sections/projects/Projects';
+import { Recognition } from '@/components/sections/Recognition';
+import { Skills } from '@/components/sections/Skills';
+import { Writing } from '@/components/sections/Writing';
 
-const HomePage: React.FC = () => {
+export default function HomePage() {
   return (
-    <div className="min-h-screen">
-      <Navigation />
-      <Hero />
-      <About />
-      <Skills />
-      <Experience />
-      <Projects />
-      <Publications />
-      <Certifications />
-      <Awards />
-      <Contact />
+    <>
+      <Navbar />
+      <main>
+        <Hero />
+        <About />
+        <Experience />
+        <Projects />
+        <Skills />
+        <Writing />
+        <Recognition />
+        <Contact />
+      </main>
       <Footer />
-    </div>
+    </>
   );
-};
-
-export default HomePage;
+}
