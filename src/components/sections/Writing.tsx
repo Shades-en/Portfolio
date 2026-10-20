@@ -10,7 +10,7 @@ export function Writing() {
     <Section id="writing">
       <SectionIntro
         eyebrow="Writing"
-        title="Research papers and technical notes."
+        title="Papers and posts"
         description="First-author IEEE papers from campus research, and articles on building memory and tooling for LLM systems."
       />
 
@@ -26,7 +26,7 @@ export function Writing() {
               linkFocusClassName,
             )}
           >
-            <p className="mb-5 text-xs font-medium uppercase tracking-widest text-muted-foreground">
+            <p className="mb-5 text-xs font-medium uppercase tracking-widest text-accent">
               {paper.venue} · {paper.date}
             </p>
             <h3 className="mb-3 text-sm font-medium leading-snug text-foreground">{paper.title}</h3>

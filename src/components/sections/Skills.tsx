@@ -1,4 +1,4 @@
-import { Section } from '@/components/shared/Section';
+import { Section, SectionIntro } from '@/components/shared/Section';
 import { skillGroups } from '@/lib/content';
 
 const shortExperience = (experience: string) =>
@@ -7,16 +7,13 @@ const shortExperience = (experience: string) =>
 export function Skills() {
   return (
     <Section id="skills">
-      <div className="mb-16 max-w-2xl">
-        <p className="mb-4 text-xs font-medium uppercase tracking-widest text-muted-foreground">
-          Skills
-        </p>
-        <h2 className="text-3xl font-medium tracking-tight text-foreground md:text-4xl">
-          The stack behind the work
-        </h2>
-      </div>
+      <SectionIntro
+        eyebrow="Skills"
+        title="What I work with"
+        description="Languages, frameworks, and infrastructure I reach for, with roughly how long I've been using each."
+      />
 
-      <div className="grid gap-px overflow-hidden rounded-sm border border-border/50 bg-background sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-14 grid gap-px overflow-hidden rounded-sm border border-border/50 bg-background sm:grid-cols-2 lg:grid-cols-3">
         {skillGroups.map(({ title, skills }, index) => (
           <div key={title} className="flex flex-col gap-4 bg-card p-6 md:p-8">
             <div className="flex items-center gap-3">

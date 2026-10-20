@@ -11,9 +11,9 @@ export function About() {
     <Section id="about">
       <div className="grid gap-12 lg:grid-cols-2">
         <div className="space-y-4">
-          <Eyebrow className="text-muted-foreground">About</Eyebrow>
-          <h2 className="max-w-xl text-5xl font-medium leading-none tracking-tighter text-foreground md:text-7xl">
-            Powerful technology, built with purpose.
+          <Eyebrow>About me</Eyebrow>
+          <h2 className="max-w-xl text-4xl font-medium leading-none tracking-tighter text-foreground md:text-6xl">
+            I like building things that hold up in the real world.
           </h2>
         </div>
         <div className="space-y-5 lg:pt-8">

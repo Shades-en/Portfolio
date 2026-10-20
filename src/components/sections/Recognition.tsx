@@ -39,7 +39,7 @@ export function Recognition() {
     <Section id="recognition">
       <SectionIntro
         eyebrow="Recognition"
-        title="Awards and certifications."
+        title="Awards and certifications"
         description="Recognition from Lowe's, Unisys, and university competitions, alongside the coursework certifications behind the fundamentals."
       />
 

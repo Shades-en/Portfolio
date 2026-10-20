@@ -14,7 +14,7 @@ function RoleRow({ role }: { role: Role }) {
         <div className="space-y-1">
           <p className="text-sm font-medium text-foreground">{role.company}</p>
           <p className="text-sm text-muted-foreground">{role.location}</p>
-          <p className="pt-2 text-xs uppercase tracking-widest text-muted-foreground">{role.duration}</p>
+          <p className="pt-2 text-xs uppercase tracking-widest text-accent">{role.duration}</p>
         </div>
       </div>
 
@@ -42,8 +42,8 @@ export function Experience() {
     <Section id="experience">
       <SectionIntro
         eyebrow="Experience"
-        title="From screening prototypes to production agents."
-        description="Four roles across retail, enterprise tooling, and hiring, each one closer to the systems that run AI in production."
+        title="Where I've worked"
+        description="Four roles across hiring, enterprise tooling, and retail, each one a step closer to running AI in production."
       />
       <div className="mt-16">
         {experience.map((role) => (
