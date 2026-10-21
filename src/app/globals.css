@@ -129,8 +129,16 @@
     --load-scale: 0.975;
   }
 
+  .swap-in {
+    --load-distance: 8px;
+    --load-scale: 1;
+    --load-blur: 0px;
+    animation: load-in 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
   @media (prefers-reduced-motion: reduce) {
-    .load-in {
+    .load-in,
+    .swap-in {
       opacity: 1;
       animation: none;
     }

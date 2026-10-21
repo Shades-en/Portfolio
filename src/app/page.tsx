@@ -2,7 +2,7 @@ import { Footer } from '@/components/layout/Footer';
 import { Navbar } from '@/components/layout/Navbar';
 import { About } from '@/components/sections/About';
 import { Contact } from '@/components/sections/contact/Contact';
-import { Experience } from '@/components/sections/Experience';
+import { Experience } from '@/components/sections/experience/Experience';
 import { Hero } from '@/components/sections/Hero';
 import { Projects } from '@/components/sections/projects/Projects';
 import { Recognition } from '@/components/sections/Recognition';
