@@ -8,7 +8,6 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { sendContactEmail, type ContactFormData } from '@/lib/actions/contact';
-import { profile, social } from '@/lib/content';
 import { cn } from '@/lib/utils';
 
 function Field({ id, label, children, className }: { id: string; label: string; children: ReactNode; className?: string }) {
@@ -47,16 +46,11 @@ export function ContactForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="mt-12 max-w-5xl rounded-sm bg-card p-5 md:p-6 lg:p-8">
-      <div className="mb-6 flex items-start justify-between gap-6 border-b border-border/40 pb-5">
-        <div>
-          <p className="text-sm font-medium text-foreground">Send a message</p>
-          <p className="mt-1 text-xs text-muted-foreground md:text-sm">
-            A few details help me reply with something useful.
-          </p>
-        </div>
-        <p className="hidden rounded-sm border border-border/40 bg-background/70 px-3 py-1.5 text-xs font-medium uppercase tracking-widest text-muted-foreground md:block">
-          4 fields
+    <form onSubmit={handleSubmit} className="rounded-lg border border-border/40 bg-card p-5 md:p-6 lg:p-8">
+      <div className="mb-6 border-b border-border/40 pb-5">
+        <p className="text-sm font-medium text-foreground">Send a message</p>
+        <p className="mt-1 text-xs text-muted-foreground md:text-sm">
+          A few details help me reply with something useful.
         </p>
       </div>
 
@@ -75,14 +69,8 @@ export function ContactForm() {
         </Field>
       </div>
 
-      <div className="mt-6 flex flex-col gap-5 border-t border-border/40 pt-5 lg:flex-row lg:items-center lg:justify-between">
-        <p className="text-xs text-muted-foreground lg:text-sm">
-          Prefer email?{' '}
-          <a href={social.email} className="underline underline-offset-4 hover:text-foreground">
-            {profile.email}
-          </a>
-        </p>
-        <Button type="submit" size="lg" disabled={isSubmitting} className="w-full lg:w-auto">
+      <div className="mt-6 flex justify-end border-t border-border/40 pt-5">
+        <Button type="submit" size="lg" disabled={isSubmitting} className="w-full sm:w-auto">
           {isSubmitting ? 'Sending…' : 'Send message'}
           <ArrowRight />
         </Button>
