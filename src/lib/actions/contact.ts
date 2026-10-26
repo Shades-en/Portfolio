@@ -2,8 +2,6 @@
 
 import { Resend } from 'resend';
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-
 export interface ContactFormData {
   name: string;
   email: string;
@@ -38,10 +36,10 @@ export async function sendContactEmail(formData: ContactFormData): Promise<Conta
       };
     }
 
-    // Get recipient email from environment variables
+    const apiKey = process.env.RESEND_API_KEY;
     const recipientEmail = process.env.CONTACT_EMAIL;
-    if (!recipientEmail) {
-      console.error('CONTACT_EMAIL environment variable is not set');
+    if (!apiKey || !recipientEmail) {
+      console.error('RESEND_API_KEY and CONTACT_EMAIL must both be set');
       return {
         success: false,
         message: 'Server configuration error. Please try again later.',
@@ -49,7 +47,7 @@ export async function sendContactEmail(formData: ContactFormData): Promise<Conta
       };
     }
 
-    // Send email using Resend
+    const resend = new Resend(apiKey);
     const { data, error } = await resend.emails.send({
       from: 'Portfolio Contact <noreply@resend.dev>', // Using Resend's default domain
       to: [recipientEmail],
